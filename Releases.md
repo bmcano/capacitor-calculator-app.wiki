@@ -4,7 +4,7 @@
        src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="75"/>
 </a>
 
-Current version of the app is `v1.0.1`.
+Current version of the app is `v1.0.2`.
 
 As of 4/29/24 the app has a `4.54 / 5` star review and over 12,000 downloads on the Google Play Store.
 
