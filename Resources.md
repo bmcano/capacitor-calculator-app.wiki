@@ -15,3 +15,6 @@ Here is a list of sites and images that cover all sorts of different information
 
 Chart with Max Operating Voltage and Tolerance
 ![image](https://github.com/user-attachments/assets/9624c685-cd51-41ab-8483-385483d6dfd5)
+
+[More info on some other types of capacitors code decoding](https://circuitspedia.com/how-to-read-ceramic-capacitor-code-value-104-chart/)
+
