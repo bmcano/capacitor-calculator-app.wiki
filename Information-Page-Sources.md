@@ -1,0 +1,1 @@
+[Ceramic Capacitor](https://en.wikipedia.org/wiki/Ceramic_capacitor)
