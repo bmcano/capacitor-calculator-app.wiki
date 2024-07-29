@@ -1,4 +1,10 @@
+## General Links
+
 [Potential Images](https://www.shutterstock.com/image-vector/capacitors-types-infographics-diagram-such-paperpolystyrenebipolarelectrolyticpolycarbonatepolyestermylarsilver-731355235)
+
+[Capacitor Types](https://en.wikipedia.org/wiki/Capacitor_types)
+
+## Capacitor Pages
 
 [Ceramic Capacitor](https://en.wikipedia.org/wiki/Ceramic_capacitor)
 
@@ -11,3 +17,5 @@
 [Mica Capacitor](https://en.wikipedia.org/wiki/Silver_mica_capacitor)
 
 [Polymer Capacitor](https://en.wikipedia.org/wiki/Polymer_capacitor)
+
+[Variable Capacitor](https://en.wikipedia.org/wiki/Variable_capacitor)
