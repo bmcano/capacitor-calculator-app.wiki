@@ -5,3 +5,5 @@
 [Electrolytic Capacitor](https://en.wikipedia.org/wiki/Electrolytic_capacitor)
 
 [Supercapacitor](https://en.wikipedia.org/wiki/Supercapacitor)
+
+[Mica Capacitor](https://en.wikipedia.org/wiki/Silver_mica_capacitor)
