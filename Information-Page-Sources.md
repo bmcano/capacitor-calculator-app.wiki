@@ -1,3 +1,5 @@
+[Potential Images](https://www.shutterstock.com/image-vector/capacitors-types-infographics-diagram-such-paperpolystyrenebipolarelectrolyticpolycarbonatepolyestermylarsilver-731355235)
+
 [Ceramic Capacitor](https://en.wikipedia.org/wiki/Ceramic_capacitor)
 
 [Film Capacitor](https://en.wikipedia.org/wiki/Film_capacitor)
