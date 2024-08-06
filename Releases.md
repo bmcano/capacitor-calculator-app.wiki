@@ -4,9 +4,9 @@
        src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="75"/>
 </a>
 
-Current version of the app is `v1.1.0`.
+Current version of the app is `v2.0.0`.
 
-As of 4/29/24 the app has a `4.54 / 5` star review and over 12,000 downloads on the Google Play Store.
+As of 4/29/24 the app has a `4.66 / 5` star review and over 19,000 downloads on the Google Play Store.
 
 ## Play Store Releases
 
@@ -17,3 +17,4 @@ As of 4/29/24 the app has a `4.54 / 5` star review and over 12,000 downloads on 
 | 1.0.2   | 5/13/23      | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/1.0.2)   |
 | 1.0.3   | 5/26/23      | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/1.0.3)   |
 | 1.1.0   | 7/26/23      | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/1.1.0)   |
+| 2.0.0   | 8/6/23       | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/2.0.0)   |
