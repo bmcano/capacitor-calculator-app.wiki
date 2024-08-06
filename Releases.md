@@ -6,7 +6,7 @@
 
 Current version of the app is `v2.0.0`.
 
-As of 4/29/24 the app has a `4.66 / 5` star review and over 19,000 downloads on the Google Play Store.
+As of 8/6/24 the app has a `4.66 / 5` star review and over 19,000 downloads on the Google Play Store.
 
 ## Play Store Releases
 
