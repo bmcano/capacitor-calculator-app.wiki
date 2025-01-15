@@ -20,3 +20,4 @@ As of 1/9/25 the app has a `4.66 / 5` star review and over 25,000 downloads on t
 | 2.0.0   | 8/6/24       | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/2.0.0)   |
 | 2.1.0   | 1/9/25       | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/2.1.0)   |
 | 2.1.1   | 1/11/25      | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/2.1.1)   |
+| 2.2.0   | 1/15/25      | [Click to view release notes](https://github.com/bmcano/CapacitorCalculatorApp/releases/tag/2.2.0)   |
